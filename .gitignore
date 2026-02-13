@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Build outputs
+/dist/
+/build/
+/coverage/
+
+# Tailwind build output (test1)
+/test1/src/output.css
+
+# Editor settings
+.vscode/
+
+# Misc
+*.log

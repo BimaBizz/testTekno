@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer components {
+    body {
+        @apply flex justify-center items-center bg-slate-100 min-h-screen;
+    }
+
+	.page {
+		@apply p-6;
+	}
+
+    .content-card {
+        @apply shadow-lg grid grid-cols-1 md:grid-cols-2 w-full max-w-4xl rounded-2xl overflow-hidden;
+    }
+
+	.image-panel {
+		@apply items-center justify-center overflow-hidden bg-slate-200 hidden md:block;
+	}
+
+	.image-cover {
+		@apply h-full w-full object-cover;
+	}
+
+	.card {
+		@apply  bg-white p-8;
+	}
+
+	.form-title {
+		@apply text-2xl font-semibold text-slate-900;
+	}
+
+	.form-subtitle {
+		@apply mt-2 text-sm text-slate-600;
+	}
+
+	.form-group {
+		@apply space-y-1;
+	}
+
+	.form-label {
+		@apply block text-sm font-medium text-slate-700;
+	}
+
+	.form-input {
+		@apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-slate-900 placeholder-slate-400 shadow-sm focus:border-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/10;
+	}
+
+	.form-error {
+		@apply text-xs text-rose-600;
+	}
+
+	.btn-primary {
+		@apply w-full rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-slate-900/20;
+	}
+
+	.success-message {
+		@apply mt-4 rounded-lg bg-emerald-50 px-3 py-2 text-sm text-emerald-700;
+	}
+}
